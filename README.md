@@ -43,4 +43,4 @@ Investigated relationships between attendance, study habits, tutoring and studen
 
 ### 📫 Connect with me
 
-[GitHub](https://github.com/jakeprice318) | [LinkedIn](www.linkedin.com/in/jakeprice-analyst)
+[GitHub](https://github.com/jakeprice318) | [LinkedIn](https://www.linkedin.com/in/jakeprice-analyst/)
